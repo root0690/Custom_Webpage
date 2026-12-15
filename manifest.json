@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Root Page",
+  "version": "1.7.0",
+  "description": "A dark, holographic science and software new tab with Google Search, editable shortcuts, quotes and local weather.",
+  "host_permissions": [
+    "https://dummyjson.com/*",
+    "https://api.open-meteo.com/*",
+    "https://geocoding-api.open-meteo.com/*",
+    "https://api.frankfurter.dev/*",
+    "https://www.google.com/*",
+    "https://www.msn.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; frame-src https://s.tradingview.com https://www.tradingview.com;"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  }
+}

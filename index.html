@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080d18">
+    <title>Root Page — Science, software &amp; space</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Root Page workspace">
+        <a class="brand" href="#top" aria-label="Root Page home"><span class="brand-mark">R<span>↗</span></span><span><strong>ROOT</strong><small>PERSONAL DASHBOARD</small></span></a>
+        <div class="sidebar-rule"></div>
+        <section class="quick-access-section" aria-labelledby="quick-access-title">
+          <div class="quick-access-heading"><div><h2 id="quick-access-title">Quick access</h2></div><span class="live-indicator">● LOCAL</span></div>
+          <div class="shortcut-layout">
+            <div class="shortcut-grid" id="shortcut-grid" aria-live="polite"></div>
+            <button class="add-shortcut" id="add-shortcut" type="button" aria-label="Add a website" title="Add a website"><span>＋</span><small>ADD</small></button>
+          </div>
+        </section>
+        <div class="sidebar-bottom"><span class="status-pulse"></span><span>ROOT WORKSPACE</span><span class="sidebar-version">v1.3</span></div>
+      </aside>
+
+      <main class="main-area" id="top">
+        <header class="topbar">
+          <div class="breadcrumb"><span>ROOT PAGE</span><b>/</b><span>YOUR WORKSPACE</span></div>
+          <div class="top-actions"><div class="zone-abbreviations" id="zone-abbreviations" aria-label="Trading center clocks and local time"><span data-timezone="Europe/London"><b>LON</b><small>GMT</small><time data-clock>--:--:--</time><i class="mini-clock" aria-hidden="true"><i class="mini-hour"></i><i class="mini-minute"></i><i class="mini-second"></i></i></span><span data-timezone="America/New_York"><b>NYC</b><small>ET</small><time data-clock>--:--:--</time><i class="mini-clock" aria-hidden="true"><i class="mini-hour"></i><i class="mini-minute"></i><i class="mini-second"></i></i></span><span data-timezone="Asia/Tokyo"><b>TYO</b><small>JST</small><time data-clock>--:--:--</time><i class="mini-clock" aria-hidden="true"><i class="mini-hour"></i><i class="mini-minute"></i><i class="mini-second"></i></i></span><span data-timezone="local"><b>LOCAL</b><small>LOCAL</small><time data-clock>--:--:--</time><i class="mini-clock" aria-hidden="true"><i class="mini-hour"></i><i class="mini-minute"></i><i class="mini-second"></i></i></span></div><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode"><span class="theme-icon">☼</span><span>LIGHT MODE</span></button></div>
+        </header>
+
+        <div class="dashboard-grid">
+          <div class="main-column">
+            <section class="hero-panel glass-panel scroll-3d reveal-on-scroll" aria-labelledby="greeting">
+              <div class="hero-copy"><p class="eyebrow"><span class="status-pulse"></span><span id="today"></span><span class="eyebrow-divider">/</span> SYSTEMS ONLINE</p>
+                <h1 id="greeting">Build beyond<br><span>the visible.</span></h1>
+                <p class="hero-description">A launchpad for the curious — code, machines, matter, light, time and the space between.</p>
+                <form class="search" action="https://www.google.com/search" method="get" role="search">
+                  <label class="sr-only" for="q">Search Google</label><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+                  <input id="q" name="q" type="search" placeholder="Search the web with Google" autocomplete="off"><kbd>ENTER ↵</kbd><button class="search-submit" type="submit" aria-label="Search Google">↗</button>
+                </form>
+                <div class="search-subline"><span>GOOGLE SEARCH</span><span class="subline-dot"></span><span>google.com</span></div>
+              </div>
+              <div class="orbital-scene" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="planet"><span class="planet-glint"></span></div><span class="scene-label label-a">C / 01</span><span class="scene-label label-b">13.8B LY</span><span class="scene-coordinate">34° 03′ N<br>118° 15′ W</span><span class="scene-cross">+</span></div>
+              <div class="hero-footer"><span><i class="tiny-spark">✦</i> THE UNIVERSE IS UNDER NO OBLIGATION TO MAKE SENSE TO YOU.</span><span>R / 001</span></div>
+            </section>
+
+            <section class="explore-section" id="explore" aria-labelledby="explore-title">
+              <div class="section-head"><div><p class="eyebrow">SELECT A VECTOR <span>/ 03</span></p><h2 id="explore-title">What are you curious about?</h2></div><span class="section-mark">SCROLL TO TILT · 01—03</span></div>
+              <div class="topic-grid">
+                <button class="topic-card topic-code scroll-3d reveal-on-scroll" type="button" data-query="computer science programming software architecture"><span class="topic-icon">&lt;/&gt;</span><span class="topic-index">FIELD 01</span><span class="topic-object code-object" aria-hidden="true"><i></i><b></b><em></em></span><strong>Computer science</strong><span>Algorithms, architecture &amp; the art of building.</span><i>EXPLORE <b>↗</b></i></button>
+                <button class="topic-card topic-robot scroll-3d reveal-on-scroll" type="button" data-query="robotics engineering artificial intelligence robotics projects"><span class="topic-icon">⌬</span><span class="topic-index">FIELD 02</span><span class="topic-object robot-object" aria-hidden="true"><i></i><b></b><em></em></span><strong>Robotics &amp; AI</strong><span>Where engineered systems learn to move.</span><i>EXPLORE <b>↗</b></i></button>
+                <button class="topic-card topic-physics scroll-3d reveal-on-scroll" type="button" data-query="space time light physics astrophysics spacetime"><span class="topic-icon">⦿</span><span class="topic-index">FIELD 03</span><span class="topic-object physics-object" aria-hidden="true"><i></i><b></b><em></em></span><strong>Space &amp; physics</strong><span>Light, time, matter and the cosmic scale.</span><i>EXPLORE <b>↗</b></i></button>
+              </div>
+            </section>
+
+            <section class="sequence-section" id="sequence" aria-labelledby="sequence-title">
+              <div class="section-head"><div><p class="eyebrow">A SCROLL THROUGH SYSTEMS <span>/ 03</span></p><h2 id="sequence-title">From idea to orbit.</h2></div><span class="section-mark">SCROLL TO SHIFT · 01—03</span></div>
+              <div class="sequence-track">
+                <div class="sequence-visual" id="sequence-visual" data-phase="software" aria-hidden="true">
+                  <div class="sequence-frame">
+                    <div class="sequence-grid"></div><span class="sequence-coordinate">ROOT LAB / <b id="sequence-index">01</b></span><span class="sequence-signal">● <span id="sequence-signal-text">SYSTEM READY</span></span>
+                    <div class="sequence-object sequence-software"><div class="software-window"><span></span><span></span><span></span><i></i><b></b><em></em></div><div class="software-slab"></div></div>
+                    <div class="sequence-object sequence-robot"><div class="robot-head"><i></i><b></b></div><div class="robot-chest"></div><div class="robot-arm arm-left"></div><div class="robot-arm arm-right"></div><div class="robot-leg leg-left"></div><div class="robot-leg leg-right"></div></div>
+                    <div class="sequence-object sequence-atom"><div class="atom-ring ring-one"></div><div class="atom-ring ring-two"></div><div class="atom-ring ring-three"></div><i class="atom-nucleus"></i><b class="atom-electron"></b></div>
+                    <div class="sequence-floor"></div>
+                  </div>
+                  <div class="sequence-progress"><span class="progress-step active" data-step="software">01</span><i></i><span class="progress-step" data-step="robotics">02</span><i></i><span class="progress-step" data-step="physics">03</span></div>
+                </div>
+                <div class="sequence-steps">
+                  <button class="sequence-step is-active" type="button" data-phase="software"><span class="step-kicker">01 / SOFTWARE</span><strong>Give an idea<br>a structure.</strong><span>Logic becomes architecture. Architecture becomes something you can touch, test, and improve.</span><i>SCROLL TO CONTINUE <b>↓</b></i></button>
+                  <button class="sequence-step" type="button" data-phase="robotics"><span class="step-kicker">02 / ROBOTICS</span><strong>Let the system<br>find its motion.</strong><span>Code reaches into the physical world: sensors read, motors respond, feedback teaches the machine.</span><i>THE MACHINE RESPONDS <b>⌬</b></i></button>
+                  <button class="sequence-step" type="button" data-phase="physics"><span class="step-kicker">03 / PHYSICS</span><strong>Zoom out<br>to the universe.</strong><span>From the circuit’s signal to starlight crossing spacetime, every scale follows a deeper pattern.</span><i>FOLLOW THE SIGNAL <b>✦</b></i></button>
+                </div>
+              </div>
+            </section>
+
+            <section class="observatory glass-panel scroll-3d reveal-on-scroll" id="observatory" aria-labelledby="observatory-title">
+              <div class="observatory-visual" aria-hidden="true"><div class="starfield"></div><div class="observatory-globe"><span></span></div><div class="globe-orbit"></div><i class="star star-1">✦</i><i class="star star-2">·</i><i class="star star-3">✧</i></div>
+              <div class="observatory-copy"><p class="eyebrow">FIELD NOTES / 001</p><h2 id="observatory-title">Look closer.<br>Think larger.</h2><p>Every signal carries a story. Every equation opens a door. Keep asking better questions.</p><a href="https://www.google.com/search?q=NASA+universe+exploration" target="_blank" rel="noreferrer">OPEN THE OBSERVATORY <span>↗</span></a></div>
+              <span class="observatory-corner">EST. ∞</span>
+            </section>
+
+            <section class="finance-section glass-panel scroll-3d reveal-on-scroll" id="markets" aria-labelledby="markets-title">
+              <div class="finance-heading"><div><p class="eyebrow">MARKET FEED / MSN MONEY</p><h2 id="markets-title">Markets at a glance.</h2></div><a id="finance-open" href="https://www.msn.com/en-in/money/markets?ocid=msedgntp&amp;id=ahkucw" target="_blank" rel="noreferrer">OPEN MSN MONEY <span>↗</span></a></div>
+              <p class="finance-note">Choose an asset class and symbol to explore its live chart. Open MSN for more market details.</p>
+              <div class="finance-tabs" role="tablist" aria-label="Market asset classes">
+                <button class="finance-tab active" type="button" role="tab" aria-selected="true" data-market-kind="stocks" data-finance-url="https://www.msn.com/en-in/money/markets?ocid=msedgntp&amp;id=ahkucw">STOCKS <span>01</span></button>
+                <button class="finance-tab" type="button" role="tab" aria-selected="false" data-market-kind="crypto" data-finance-url="https://www.msn.com/en-in/money/cryptocurrencies?ocid=msedgntp">CRYPTO <span>02</span></button>
+                <button class="finance-tab" type="button" role="tab" aria-selected="false" data-market-kind="forex" data-finance-url="https://www.msn.com/en-in/money/markets?ocid=msedgntp&amp;id=ahkucw">FOREX <span>03</span></button>
+                <button class="finance-tab" type="button" role="tab" aria-selected="false" data-market-kind="commodities" data-finance-url="https://www.msn.com/en-in/money/markets?ocid=msedgntp&amp;id=ahkucw">COMMODITIES <span>04</span></button>
+              </div>
+              <div class="market-controls"><label for="market-symbol">CHOOSE SYMBOL</label><select id="market-symbol" aria-label="Choose a market symbol"></select><form class="market-symbol-form" id="market-symbol-form"><label for="custom-market-symbol">OR ENTER SYMBOL</label><input id="custom-market-symbol" type="text" placeholder="NASDAQ:MSFT" autocomplete="off"><button type="submit">LOAD CHART ↗</button></form></div>
+              <div class="finance-frame-wrap"><iframe class="market-chart-frame" id="market-chart-frame" src="https://s.tradingview.com/widgetembed/?frameElementId=root-market-chart&amp;symbol=FOREXCOM%3ASPXUSD&amp;interval=D&amp;hidesidetoolbar=1&amp;hidetoptoolbar=0&amp;symboledit=1&amp;saveimage=0&amp;hideideas=1&amp;theme=dark&amp;style=1&amp;timezone=Etc%2FUTC&amp;withdateranges=1&amp;hidevolume=1&amp;locale=en" title="Interactive global markets chart" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe></div>
+              <div class="finance-footer"><span>INTERACTIVE CHART · TRADINGVIEW</span><a id="finance-open-footer" href="https://www.msn.com/en-in/money/markets?ocid=msedgntp&amp;id=ahkucw" target="_blank" rel="noopener noreferrer">OPEN MSN STOCKS ↗</a></div>
+              <form class="google-converter" id="google-converter"><div><label for="convert-amount">CURRENCY CONVERTER · REFERENCE RATE</label><input id="convert-amount" type="number" min="0.01" step="any" value="1" aria-label="Amount to convert"></div><label class="currency-select-label" for="convert-from">FROM<select id="convert-from"><option>USD</option><option>INR</option><option>EUR</option><option>GBP</option><option>JPY</option><option>AUD</option><option>CAD</option><option>CHF</option></select></label><span class="converter-arrow">→</span><label class="currency-select-label" for="convert-to">TO<select id="convert-to"><option selected>INR</option><option>USD</option><option>EUR</option><option>GBP</option><option>JPY</option><option>AUD</option><option>CAD</option><option>CHF</option></select></label><button type="submit" id="convert-button">CONVERT HERE</button><output class="conversion-result" id="conversion-result" aria-live="polite">Enter an amount to convert.</output><a class="google-conversion-link" id="google-conversion-link" href="https://www.google.com/search?q=1+USD+to+INR" target="_blank" rel="noopener noreferrer">OPEN GOOGLE CONVERTER ↗</a></form>
+            </section>
+            <footer class="page-footer"><span>ROOT PAGE <i>·</i> A PERSONAL FRONTIER</span><span>MADE FOR THE CURIOUS <b>✳</b></span></footer>
+          </div>
+
+          <aside class="insight-rail" aria-label="Live information">
+            <section class="quote-panel glass-panel" aria-labelledby="quote-label"><div class="rail-head"><p class="eyebrow" id="quote-label">A THOUGHT TO CARRY</p><span class="quote-flare">✳</span></div><div class="quote-mark">“</div><blockquote id="quote-text" aria-live="polite">Loading a thought from the network…</blockquote><div class="quote-meta"><span id="quote-author">CONNECTING TO THE SIGNAL</span><a id="quote-source" href="https://dummyjson.com/docs/quotes" target="_blank" rel="noreferrer">ONLINE QUOTES ↗</a></div><button class="quote-refresh" id="quote-refresh" type="button" aria-label="Load another quote" title="Load another quote">⟳</button></section>
+
+            <section class="weather-panel glass-panel" aria-labelledby="weather-title"><div class="rail-head"><p class="eyebrow" id="weather-title">LOCAL CONDITIONS</p><span class="weather-signal"><i></i> LIVE</span></div><div class="weather-location-row"><div class="weather-symbol" aria-hidden="true">☼</div><div><div class="weather-place" id="weather-place">SET A LOCATION</div><div class="weather-summary" id="weather-summary">Waiting for coordinates</div></div></div><div class="temperature-row"><span id="weather-temp">--°</span><span class="weather-refresh" id="weather-updated">Open settings to choose a location</span></div><div class="weather-metrics"><div><span>HUMIDITY</span><strong id="weather-humidity">--%</strong></div><div><span>RAIN CHANCE</span><strong id="weather-rain">--%</strong></div><div><span>WIND SPEED</span><strong id="weather-wind">-- <small>km/h</small></strong></div></div><button class="location-button" id="location-button" type="button"><span>⌖</span> SET WEATHER LOCATION <b>↗</b></button>
+              <form class="location-form" id="location-form" hidden><label for="city-input">SEARCH A CITY</label><div class="location-input-row"><input id="city-input" type="search" placeholder="e.g. Bengaluru"><button type="submit" aria-label="Find city">↵</button></div><button class="geo-button" type="button" id="geo-button">◎ Use my current location</button><p class="location-error" id="location-error" aria-live="polite"></p></form>
+              <p class="weather-credit">FORECAST DATA · <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">OPEN-METEO</a></p>
+            </section>
+
+            <section class="system-panel"><div class="system-top"><span class="system-dot"></span><span>ROOT SYSTEM</span><span class="system-state">READY</span></div><div class="system-rule"><i></i></div><div class="system-foot"><span>NEW TAB PROTOCOL</span><span>V. 01.0.0</span></div></section>
+          </aside>
+        </div>
+      </main>
+    </div>
+
+    <dialog class="link-dialog" id="link-dialog"><form id="link-form" method="dialog"><div class="dialog-head"><div><p class="eyebrow">SHORTCUT CONFIGURATION</p><h2 id="link-dialog-title">Add a destination</h2></div><button class="dialog-close" id="dialog-close" type="button" aria-label="Close">×</button></div><label for="link-name">DISPLAY NAME</label><input id="link-name" name="name" maxlength="24" placeholder="e.g. GitHub" required><label for="link-url">WEBSITE URL</label><input id="link-url" name="url" type="url" placeholder="https://github.com" required><label for="link-icon">CUSTOM ICON IMAGE URL · OPTIONAL</label><input id="link-icon" name="icon" type="url" placeholder="https://example.com/icon.png"><div class="dialog-actions"><button class="cancel-link" id="cancel-link" type="button">CANCEL</button><button class="save-link" id="save-link-button" type="submit">SAVE SHORTCUT <span>↗</span></button></div><p class="dialog-note">Saved in this browser profile. Your shortcuts stay on this device.</p></form></dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
